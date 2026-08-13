@@ -1,0 +1,6 @@
+{
+  "name": "StudyPilot — Multi-PG Management SaaS",
+  "description": "Enterprise Multi-PG & Hostel Management SaaS with Property Assessments, Accounting, Expenses, Rent Collection, Resident Lifecycle, Inventory, Staff & AI Insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
